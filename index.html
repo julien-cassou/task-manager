@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <title>Task Manager</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles/style.css">
+        <link rel="stylesheet" href="styles/todo-list.css">
+        <link rel="stylesheet" href="styles/timer.css">
+        <link rel="stylesheet" href="styles/spotify.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+
+        <script src="scriptes/scripte.js" defer></script>
+        <script src="scriptes/clock.js" defer></script>
+        <script src="scriptes/spotify.js" defer></script>
+        <script src="scriptes/main.js" defer></script>
+    </head>
+
+    <body>
+
+        <main>
+            <section class="todo-list">
+                <legend>TO DO LIST</legend>
+                <img src="styles/images/edit.png" alt="edit" id="edit">
+                <img src="styles/images/add.png" alt="add" id="add" class="display">
+                <img src="styles/images/checked.png" alt="valid" id="valid" class="display">
+                
+                <div id="clear" class="display">
+                    <div class="clear">
+                        <p>CLEAR</p>
+                    </div>
+                </div>
+
+                <div  class="ligne L1 display" id="enHaut">
+                    <input name="tache" class="tasks" type="checkbox" id="tache1">
+                    <input type="text" id="inputTache1" maxlength="44" name="tâche" autocomplete="off">
+                    <img src="styles/images/delete.png"  class="display delete">
+                </div>
+                <div class="ligne L2 display">
+                    <input class="tasks" type="checkbox" id="tache2">
+                    <input type="text" id="inputTache2" maxlength="44" name="tâche" autocomplete="off">
+                    <img src="styles/images/delete.png"  class="display delete"> 
+                </div> 
+                <div class="ligne L3 display">
+                    <input class="tasks" type="checkbox" id="tache3">
+                    <input type="text" id="inputTache3" maxlength="44" name="tâche" autocomplete="off">
+                    <img src="styles/images/delete.png" class="display delete"> 
+                </div>
+                <div class="ligne L4 display">
+                    <input class="tasks" type="checkbox" id="tache4"> 
+                    <input type="text" id="inputTache4" maxlength="44" name="tâche" autocomplete="off">
+                    <img src="styles/images/delete.png" class="display delete">
+                </div>
+                <div class="ligne L5 display">
+                    <input class="tasks" type="checkbox" id="tache5"> 
+                    <input type="text" id="inputTache5" maxlength="44" name="tâche" autocomplete="off">
+                    <img src="styles/images/delete.png" class="display delete">
+                </div>
+                <div class="ligne L6 display">
+                    <input class="tasks" type="checkbox" id="tache6"> 
+                    <input type="text" id="inputTache6" maxlength="44" name="tâche" autocomplete="off">
+                    <img src="styles/images/delete.png" class="display delete">
+                </div>
+                <div class="ligne L7 display">
+                    <input class="tasks" type="checkbox" id="tache7"> 
+                    <input type="text" id="inputTache7" maxlength="44" name="tâche" autocomplete="off">
+                    <img src="styles/images/delete.png" class="display delete">
+                </div>
+                <div class="ligne L8 display">
+                    <input class="tasks" type="checkbox" id="tache8">
+                    <input type="text" id="inputTache8" maxlength="44" name="tâche" autocomplete="off"> 
+                    <img src="styles/images/delete.png" class="display delete">
+                </div>
+                <div class="ligne L9 display">
+                    <input class="tasks" type="checkbox" id="tache9"> 
+                    <input type="text" id="inputTache9" maxlength="44" name="tâche" autocomplete="off">
+                    <img src="styles/images/delete.png" class="display delete">
+                </div>
+                <div class="ligne L10 display">
+                    <input class="tasks" type="checkbox" id="tache10">
+                    <input type="text" id="inputTache10" maxlength="44" name="tâche" autocomplete="off">
+                    <img src="styles/images/delete.png" class="display delete">
+                </div>
+                <div class="ligne L11 display">
+                    <input class="tasks" type="checkbox" id="tache11"> 
+                    <input type="text" id="inputTache11" maxlength="44" name="tâche" autocomplete="off">
+                    <img src="styles/images/delete.png" class="display delete">
+                </div>
+                <input type="submit" value="Finish" class="termine">
+
+                <div id="infoParent" class="display">
+                    <div class="information">
+                        <img src="styles/images/info.gif" alt="information">
+                        <p>Il n'y a plus assez de place !</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="display" id="Award">   
+                <div class="award">
+                    <img src="styles/images/award.png">
+                    <p> 🎉 Well Done ! 🎉 </p>
+                </div>
+            </div>
+
+            <section class="timer" id="timer">
+                <img src="styles/images/settings.png" alt="settings" class="settings-icon">
+                <div class="haut-timer"></div>
+                <div class="bas-timer"></div>
+                <div class="droite-timer"></div>
+                <div class="gauche-timer"></div>
+                <div class="minute-mark" style="transform: rotate(30deg) translateY(-90px);"></div>
+                <div class="minute-mark" style="transform: rotate(60deg) translateY(-90px);"></div>
+                <div class="minute-mark" style="transform: rotate(120deg) translateY(-90px);"></div>
+                <div class="minute-mark" style="transform: rotate(150deg) translateY(-90px);"></div>
+                <div class="minute-mark" style="transform: rotate(210deg) translateY(-90px);"></div>
+                <div class="minute-mark" style="transform: rotate(240deg) translateY(-90px);"></div>
+                <div class="minute-mark" style="transform: rotate(300deg) translateY(-90px);"></div>
+                <div class="minute-mark" style="transform: rotate(330deg) translateY(-90px);"></div>
+                
+                <div class="screen">
+                    <p class="normal">00:05:00</p>
+                </div>
+
+                <div id="ButtonsTimer" class="display">
+                    <button class="buttonTimer" id="play1">
+                        ▶
+                    </button>
+                    <button class="buttonTimer">
+                        <img src="styles/images/replay.png" alt="replay">
+                    </button>
+                </div>
+
+                <div id="ButtonsTimer2" class="">
+                    <button class="buttonTimer display" id="pause">
+                        <img src="styles/images/pause.png" alt="pause">
+                    </button>
+                    <button class="buttonTimer display" id="play2">
+                        ▶
+                    </button>
+                </div>
+
+                <div id="ButtonsTimer3" class="display">
+                    <button class="buttonTimer" id="pause3">
+                        <img src="styles/images/pause.png" alt="pause">
+                    </button>
+                    <button class="buttonTimer display" id="play3">
+                        ▶
+                    </button>
+                </div>
+
+
+                <div id="ButtonsTimer4" class="">
+                    <button class="buttonTimer display" id="pause4">
+                        <img src="styles/images/pause.png" alt="pause">
+                    </button>
+                    <button class="buttonTimer display" id="play4">
+                        ▶
+                    </button>
+                </div>
+            </section>
+
+            <div id="setting" class="display">
+                <section class="settings">
+                    <div id="navbar">
+                        <div class="titre">
+                            <p>Settings</p>
+                        </div>
+                        <img src="styles/images/close.png" alt="close">
+                    </div>
+
+                <div id="window" class="">
+                    <!-- <div class="bouton-settings top" id="one">
+                        <p class="chevron">Heure</p>
+                    </div> -->
+                    <div class="bouton-settings top" id="two">
+                        <p class="chevron">Chrono</p>
+                    </div>
+                    <div class="bouton-settings" id="three">
+                        <p class="chevron">Minuteur</p>
+                    </div>
+                    <div class="bouton-settings bot" id="four">
+                        <p class="chevron">Pomodoro</p>
+                    </div>
+                </div>
+                    
+                
+                <!-- EN SUSPENS -->
+                <div class="Heure display">
+                    <p>Heure > Couleur:</p>
+                    <label for="red">Red
+                        <input id="red" name="red" type="checkbox">
+                    </label>
+                    <label for="yellow">Yellow
+                        <input id="yellow" name="yellow" type="checkbox">
+                    </label>
+                    <p>Cadran ou Numérique</p>
+                </div>
+
+                <div class="display" id="Minuteur">
+                    <div class="minuteur">
+                        <input type="text" maxlength="8" id="timeInput" autocomplete="off" placeholder="00:00:00" value="00:05:00" inputmode="numeric">
+                    </div>
+                    <div class="ligneMinuteur"></div>
+                    <input class="ajoutTemps one" type="button" value="+0:30"><input type="button" class="ajoutTemps" value="+1:00"><input type="button" class="ajoutTemps" value="+5:00">
+                    <button class="play" id="buttonplay">
+                        ▶
+                    </button>   
+                </div>
+                
+                <div id="test" class="display">
+                    <div class="Pomodoro">
+                        <div class="navPomodoro">
+                            <button class="buttonPomodoro clicked" id="firstPomodoro">Pomodoro</button>
+                            <button class="buttonPomodoro">Short</button>
+                            <button class="buttonPomodoro">Long</button>
+                        </div>
+                        <input id="timePomodoro1" class="" value="25" maxlength="2" type="number" placeholder="25" min="1" max="60" autocomplete="off">
+                        <input id="timePomodoro2" class="display" value="5" maxlength="2" type="number" placeholder="25" min="1" max="10" autocomplete="off">
+                        <input id="timePomodoro3" class="display" value="15" maxlength="2" type="number" placeholder="25" min="5" max="30" autocomplete="off">
+                        <button class="startPomodoro">START</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+            <section class="spotify">
+                <div class="LIEN">
+                    <div class="lien">
+                        <input type="text" id="playlistInput" value="https://open.spotify.com/embed/playlist/5zmazlYbzozNlKeq4GgJAF" placeholder="Colle un lien Spotify ici, (rajoute /embed avant /playlist)">
+                        <button>Charger</button>
+                    </div>
+                </div>
+                <iframe class="display ifram" style="border-radius:12px" 
+        src="https://open.spotify.com/embed/playlist/5zmazlYbzozNlKeq4GgJAF" 
+        frameBorder="0" 
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+        loading="lazy">
+                </iframe>
+            </section>
+        </main>
+
+        <footer>
+        @Copyright : Julien CASSOU. 
+        </footer>
+    </body>
+    
+</html>

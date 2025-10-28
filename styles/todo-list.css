@@ -1,0 +1,233 @@
+/* ==============================
+    Todo-List
+   ==============================
+*/
+
+.todo-list {
+  background-color: rgb(233, 199, 199) ;
+  border-radius: 2rem;
+  background-image:
+    linear-gradient(white 0px, white 50px), /* bande blanche fixe en haut */
+    repeating-linear-gradient(
+      to bottom,
+      white 0px,
+      white 23px,
+      #d0e7ff 23px,
+      #d0e7ff 24px,
+      white 24px,
+      white 32px
+  );
+
+  background-repeat: no-repeat, repeat;
+  background-size: 100% 50px, 100% auto;
+  width: 100%;
+  max-width: 320px;
+  min-height: 450px;
+  max-height: 455px;
+  position: fixed;
+  top: 100px;
+  left: 80px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0.5, 0.5);
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+}
+
+.todo-list::before {
+  content: "";
+  position: absolute;
+  left: -20px;
+  top: 30px;
+  width: 50px;
+  height: 400px;
+  background-image: url("images/crochets.png");
+}
+
+img[id="edit"] {
+  position: absolute;
+  right: 20px;
+  top: 5px;
+}
+
+input[type="checkbox"] {
+  cursor: pointer;
+  height: 19px;
+  width: 19px;
+}
+
+legend {
+    position: absolute;
+    top: -10px;
+    left: 100px;
+    padding: 5px 20px 3px 20px;
+    background-color: orange;
+    color: white;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+    .todo-list {
+      top: 15px;
+      left: 15px;
+    }
+}
+
+/* ==============================
+    Lignes 
+   ==============================
+*/
+
+.ligne {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: 32px; 
+  width: 99%;
+  box-sizing: border-box;
+  padding-left: 2em;
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.4rem;
+}
+
+input[type="text"] {
+  all: unset;
+  cursor: pointer;
+  flex: 1;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+#enHaut {
+  margin-top: 34px;
+}
+
+/* ======================================
+               affichage boutons
+=======================================*/
+
+
+.display {
+    display: none;
+}
+
+.clear {
+  background-color: grey;
+  max-height: 20px;
+  padding: 2px 5px 2px 5px;
+  border-radius: 8px;
+  
+  position: absolute;
+  top: 5px;
+  left: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.delete {
+  align-items: end;
+}
+
+#add {
+    position: absolute;
+    right: 53px;
+    top: 5px;
+}
+
+#valid {
+  position: absolute;
+  right: 20px;
+  top: 5px;
+}
+
+.termine {
+  position: absolute;
+  bottom: -10px;
+  left: 115px;
+  background-color: orange;
+  color: white;
+  border: none; 
+  padding: 5px 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.termine:hover {
+  background-color: rgb(226, 155, 23);
+}
+
+.termine:active {
+  transform: scale(0.97);
+}
+
+.information {
+  background-color: white;
+  border: 3px solid black;
+  width: 200px;
+  height: 25px;
+  position: absolute;
+  top: -50px;
+  right: -170px;
+  border-radius: 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.information img {
+  border-radius: 10px;
+}
+
+.information p {
+  font-size: 12px;
+  margin: auto;
+}
+
+.award {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  
+  background: linear-gradient(135deg, #ffe26f, #f9c80e);
+  border: 2px solid #e6ac00;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  font-size: 18px;
+  color: #2d2d2d;
+
+  transition: transform 0.2s ease;
+  cursor: pointer;
+
+}
+
+
+.award:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.award img {
+  animation: bounce 1.2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+#Award {
+  position: relative;
+  z-index: 100000;
+  margin-right: 0px;
+}
